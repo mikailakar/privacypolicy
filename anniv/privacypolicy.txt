@@ -1,7 +1,7 @@
 Privacy Policy  
 ==============
 
-Last updated: September 24, 2026
+Last updated: November 11, 2026
 
 This Privacy Policy describes Our policies and procedures on the collection,
 use and disclosure of Your information when You use the Service and tells You
@@ -81,9 +81,41 @@ Types of Data Collected
 Personal Data  
 *************
 
-While using Our Service, We may ask You to provide Us with certain personally
-identifiable information that can be used to contact or identify You.
-Personally identifiable information may include, but is not limited to:
+Anniv works offline and stores all birthday entries You add or import locally
+on Your Device. While using Our Service, We may ask You to provide or select
+certain information strictly on Your Device, including:
+
+  * Contact names and birthday dates (day, month, and optional birth year)
+    that You enter manually or choose to import.
+
+Device Permissions & Local Data (Contacts, Calendar, Notifications)  
+*******************************************************************
+
+With Your explicit permission and only when You actively choose to use these
+optional features, Anniv accesses:
+
+  * Contacts (`READ_CONTACTS`): Accessed only when You tap "Import from
+    Contacts" in the Import & Export screen. Anniv reads contact display names
+    and birthday dates locally on Your Device so You can preview and select
+    which birthdays to add to the Application.
+  * Calendar (`READ_CALENDAR`): Accessed only when You tap "Import from
+    Device Calendar" in the Import & Export screen. Anniv lists available
+    calendars and reads event titles and dates locally on Your Device so You
+    can preview and select birthday events to add to the Application.
+  * Calendar Files (`.ics`) & Backup Files (`.json`): Accessed only when You
+    explicitly select a file via the system file picker to import or export
+    birthday entries locally.
+  * Notifications & Exact Alarms (`POST_NOTIFICATIONS`, `SCHEDULE_EXACT_ALARM`):
+    Used solely on Your Device to schedule and display local birthday
+    reminders at the time You configure.
+
+All contacts, calendar events, and birthday entries read through these
+permissions are processed 100% locally on Your Device. Anniv does NOT upload,
+transmit to external servers, sell, rent, or share Your contacts, calendar
+data, or birthday list with Us or any third party. You can delete any stored
+birthday entries within the Application, revoke Contacts or Calendar
+permissions in Your Device settings at any time, or uninstall the Application
+to remove all locally stored data.
 
 Usage Data  
 **********
