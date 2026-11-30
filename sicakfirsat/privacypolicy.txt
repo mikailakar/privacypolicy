@@ -1,1 +1,76 @@
+Sıcak Fırsat - Gizlilik Politikası
+==================================
 
+Son güncelleme: 30 Kasım 2026
+
+Bu Gizlilik Politikası, Sıcak Fırsat uygulamasını kullandığınızda bilgilerinizin toplanması, kullanılması ve paylaşılmasına ilişkin politikalarımızı ve gizlilik haklarınızı açıklar.
+
+Kişisel verilerinizi yalnızca Hizmeti sunmak, iyileştirmek ve yasal yükümlülüklerimizi yerine getirmek amacıyla, geçerli hukuki dayanaklar (gerektiğinde açık rızanız dahil) çerçevesinde işleriz.
+
+Yorumlama ve Tanımlar
+---------------------
+* Hesap: Hizmetimize veya Hizmetimizin belirli bölümlerine erişmek için sizin adınıza oluşturulan benzersiz kullanıcı hesabı.
+* Uygulama / Şirket ("Biz"): Sıcak Fırsat mobil uygulamasını ve topluluk platformunu ifade eder.
+* Ülke: Türkiye.
+* Cihaz: Hizmete erişebilen telefon, tablet veya bilgisayar gibi her türlü cihaz.
+* Kişisel Veriler: Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgi.
+* Hizmet Sağlayıcı: Hizmetin sunulmasına, barındırılmasına veya analiz edilmesine yardımcı olmak üzere bizim adımıza veri işleyen üçüncü taraf kişi veya kuruluşlar.
+* Kullanım Verileri: Hizmetin kullanımı sırasında otomatik olarak toplanan teknik ve tanılama verileri.
+
+Toplanan Veriler
+----------------
+Kişisel Veriler:
+Hizmetimizi kullanırken sizinle iletişim kurmak veya hesabınızı tanımlamak için aşağıdaki bilgileri talep edebiliriz:
+* E-posta adresi
+* Kullanıcı adı, profil bilgileri ve topluluk içinde paylaştığınız fırsatlar ile yorumlar
+
+Kullanım Verileri ve Yerel Depolama:
+Uygulamayı kullandığınızda IP adresi, cihaz türü, işletim sistemi sürümü, uygulama içi etkileşimler ve hata/tanılama kayıtları gibi veriler otomatik olarak işlenebilir. Ayrıca tema seçimi, alarm anahtar kelimeleri, kaydettiğiniz fırsatlar ve oylamalarınız gibi tercihler cihazınızda yerel olarak saklanır.
+
+Kişisel Verilerin Kullanım Amaçları
+-----------------------------------
+* Hizmeti sunmak, sürdürmek ve performansını izlemek
+* Kullanıcı hesabınızı yönetmek ve kayıtlı kullanıcılara sunulan özelliklere erişim sağlamak
+* İzin vermeniz halinde yeni fırsatlar, yorum yanıtları veya alarmlar için anlık bildirimler göndermek (bu izinleri Ayarlar üzerinden dilediğiniz zaman kapatabilirsiniz)
+* Destek ve iletişim taleplerinizi yönetmek ve yanıtlamak
+* Kullanım eğilimlerini analiz etmek, güvenliği sağlamak ve kullanıcı deneyimini iyileştirmek
+
+Kişisel Verilerin Paylaşımı
+---------------------------
+* Hizmet Sağlayıcılarla: Uygulama altyapısını, kimlik doğrulamayı ve hata analizini sağlamak amacıyla teknik hizmet sağlayıcılarla.
+* Diğer Kullanıcılarla: Herkese açık fırsat, yorum veya profil alanlarında bilgi paylaştığınızda bu içerikler diğer kullanıcılar tarafından görüntülenebilir.
+* Yasal Yükümlülükler: Kanunen zorunlu olması veya yetkili kamu kurumlarının geçerli talepleri halinde.
+* Açık Rızanızla: Rıza gösterdiğiniz diğer durumlarda.
+
+Verilerin Saklanma Süresi
+-------------------------
+Kişisel verileriniz yalnızca bu Gizlilik Politikası'nda belirtilen amaçlar için gerekli olan süre boyunca saklanır. Hesap bilgileri hesabınız aktif olduğu sürece ve hesap kapatma sonrası olası uyuşmazlıkların çözümü için en fazla 24 aya kadar; destek yazışmaları ve sunucu/kullanım kayıtları ise güvenlik ve kalite takibi amacıyla en fazla 24 aya kadar muhafaza edilebilir.
+
+Saklama süresi dolduğunda verileriniz sistemlerimizden güvenli biçimde silinir veya kimliğinizle ilişkilendirilemeyecek şekilde anonim hale getirilir.
+
+Veri Silme ve Kullanıcı Haklarınız
+----------------------------------
+Hakkınızda topladığımız kişisel verilerin silinmesini, düzeltilmesini veya bunlara erişim sağlanmasını talep etme hakkına sahipsiniz. Hesap ayarlarınız üzerinden bilgilerinizi güncelleyebilir, Ayarlar > Uygulama verileri bölümünden cihazda saklanan önbellek ve yerel veritabanı verilerini temizleyebilir veya doğrudan bizimle iletişime geçebilirsiniz.
+
+Yasal yükümlülükler veya hukuki hakların korunması gerektiğinde belirli kayıtları kanuni süreler boyunca saklamamız gerekebilir.
+
+Veri Güvenliği ve Uluslararası Aktarım
+--------------------------------------
+Verilerinizin güvenliğini korumak için ticari olarak makul teknik ve idari önlemler alıyoruz; ancak internet üzerinden yapılan hiçbir iletimin veya elektronik depolamanın %100 güvenli olduğu garanti edilemez. Verileriniz farklı ülkelerdeki sunucularda işlendiğinde yürürlükteki veri koruma mevzuatına uygun güvenceler sağlanır.
+
+Çocukların Gizliliği
+--------------------
+Hizmetimiz 16 yaşın altındaki bireylere yönelik değildir ve 16 yaşın altındaki kişilerden bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri sağladığını fark etmeniz halinde lütfen bizimle iletişime geçin; ilgili verileri en kısa sürede sunucularımızdan kaldırırız.
+
+Üçüncü Taraf Web Sitelerine Bağlantılar
+---------------------------------------
+Uygulamamız, bizim tarafımızdan işletilmeyen üçüncü taraf mağaza ve web sitelerine bağlantılar içerebilir. Bu sitelerin içeriklerinden ve gizlilik uygulamalarından sorumlu değiliz; ziyaret ettiğiniz her sitenin gizlilik politikasını incelemenizi öneririz.
+
+Bu Gizlilik Politikası'ndaki Değişiklikler
+------------------------------------------
+Gizlilik Politikamızı zaman zaman güncelleyebiliriz. Değişiklikleri bu sayfada yayımlayarak ve üst kısımdaki "Son güncelleme" tarihini yenileyerek sizi bilgilendiririz.
+
+İletişim
+--------
+Bu Gizlilik Politikası hakkında sorularınız veya veri talepleriniz için bize ulaşabilirsiniz:
+* E-posta: mickaccpb@gmail.com
