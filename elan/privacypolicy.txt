@@ -1,8 +1,8 @@
 Privacy Policy  
 ==============
 
-Last updated: December 15, 2026
-Application: Elan
+Last updated: December 29, 2026
+Application: Elan (and Elan for Watch)
 Developer: Mikail Akar
 
 This Privacy Policy describes Our policies and procedures on the collection,
@@ -102,6 +102,9 @@ access, collect, and process certain health and physical activity data:
      repetitions, weight lifted, rest timer intervals, workout duration, active time,
      and completion timestamps.
    * Body Measurements: Body weight and height.
+   * Wearable Sensor & Activity Data (Elan for Watch, Optional): When using the
+     watch companion app, real-time heart rate, heart rate zones, estimated active
+     calories, and accelerometer/motion data for automatic rep counting.
 
 2. How We Access and Collect Health Data:
    * Direct User Input: Data You manually enter into the Application when
@@ -110,6 +113,11 @@ access, collect, and process certain health and physical activity data:
    * Android Health Connect API: With Your explicit, voluntary permission, Elan
      reads and writes health and fitness records (specifically: Exercise sessions,
      Body Weight, and Height) via the Android Health Connect system on Your device.
+   * Watch Sensors & Local Wear Engine Sync (Elan for Watch, Optional): With Your
+     explicit permission on the watch, Elan for Watch accesses body sensors (heart
+     rate) and physical activity/accelerometer sensors during active workouts.
+     Workout routines, sets, and completed sessions are synced directly between
+     Your phone and watch over the local Huawei Wear Engine connection.
 
 3. Purpose of Accessing and Using Health Data:
    * To record, structure, and display Your personal workout log and training history.
@@ -175,6 +183,11 @@ The Company may use Personal Data for the following purposes:
   * To synchronize fitness records with Android Health Connect: with Your explicit
     consent, to read and write completed workout sessions, body weight, and height
     to maintain unified fitness records across Your device.
+
+  * To provide Wearable Companion features (Elan for Watch): when You connect a
+    supported smartwatch, to sync workout routines and progress locally between
+    Your phone and watch via Wear Engine, display live heart rate and calories,
+    and power optional accelerometer-based rep counting during workouts.
 
   * To manage Your Account: to manage Your registration as a user of the
     Service. The Personal Data You provide can give You access to different
@@ -342,7 +355,8 @@ have a legal obligation or lawful basis to do so.
 
 You can also revoke Elan's access to Android Health Connect at any time via Your
 device settings (Settings > Security & Privacy > Privacy > Health Connect > App
-permissions > Elan).
+permissions > Elan), or revoke watch sensor permissions / uninstall Elan for
+Watch on Your smartwatch to remove local watch data.
 
 Disclosure of Your Personal Data  
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -438,8 +452,8 @@ If You have any questions about this Privacy Policy, You can contact Us:
 隐私政策（中文版）  
 ==================
 
-最后更新日期：2026年12月15日
-应用名称：Elan
+最后更新日期：2026年12月29日
+应用名称：Elan（及 Elan 手表版）
 开发者：Mikail Akar
 
 本隐私政策说明了在您使用本服务时，我们对您信息的收集、使用和披露政策与程序，并告知您的隐私权利以及法律如何保护您。
@@ -505,10 +519,12 @@ Elan 是一款专注于体能训练记录与健身管理的应用程序。为向
 1. 收集与访问的健康及健身数据类别：
    * 运动与训练数据：所执行的动作名称、组数、次数、负重重量、休息计时时长、训练总时长、活动时间及完成时间戳。
    * 身体测量数据：体重与身高。
+   * 手表传感器与运动数据（Elan 手表版，可选）：在使用手表端协同应用时，实时心率、心率区间、估算消耗热量，以及用于自动计次的加速度/运动传感器数据。
 
 2. 我们如何访问和收集健康数据：
    * 用户直接输入：您在记录训练、创建自定义动作、制定训练计划或更新个人身体测量数据时手动输入本应用程序的数据。
    * Android Health Connect API：仅在获得您明确、自愿授权的情况下，Elan 才会通过您设备上的 Android Health Connect 系统读取和写入健康与健身记录（具体包括：运动记录、体重和身高）。
+   * 手表传感器与本地 Wear Engine 同步（Elan 手表版，可选）：仅在获得您在手表端明确授权后，Elan 手表版才会在训练期间访问身体传感器（心率）与运动/加速度传感器。训练计划、组数与已完成训练记录仅通过本地华为 Wear Engine 连接在手机与手表之间直接同步。
 
 3. 访问与使用健康数据的目的：
    * 记录、整理并展示您的个人训练日志与训练历史。
@@ -549,6 +565,7 @@ Elan 是一款专注于体能训练记录与健身管理的应用程序。为向
   * 提供并维护本服务，包括监控本服务的使用情况。
   * 提供训练记录与体能健身功能：记录您的训练组数、次数与重量，计算训练容量与个人最佳成绩，展示动作历史图表，监测体重与身高趋势，并提供休息计时器。
   * 与 Android Health Connect 同步健身记录：在获得您明确同意的情况下，读取和写入已完成的训练记录、体重与身高，以在您的设备上保持统一的健身记录。
+  * 提供智能手表协同功能（Elan 手表版）：当您连接支持的智能手表时，通过本地 Wear Engine 在手机与手表之间同步训练计划与进度，在训练期间显示实时心率与热量，并提供可选的加速度计自动计次功能。
   * 管理您的账号：管理您作为本服务用户的注册信息。您提供的个人数据可使您使用作为注册用户可访问的本服务各项功能。
   * 履行合同：制定、遵守及履行您购买的产品、项目或服务的购买合同，或您通过本服务与我们订立的任何其他合同。
   * 联系您：在必要或合理的情况下，通过电子邮件、电话、短信或移动应用推送通知等电子通信方式就功能、产品或已订购服务（包括安全更新）的更新或信息通知与您联系。
@@ -598,7 +615,7 @@ Elan 是一款专注于体能训练记录与健身管理的应用程序。为向
 
 您有权删除或请求我们协助删除我们收集的关于您的个人数据。您可以在本服务内直接更新、修改或删除您的部分信息，也可以随时联系我们请求访问、更正或删除您提供的任何个人数据。请注意，在存在法律义务或合法依据时，我们可能需要保留某些信息。
 
-您也可以随时通过设备设置（设置 > 安全与隐私 > 隐私 > Health Connect > 应用权限 > Elan）撤销 Elan 对 Android Health Connect 的访问权限。
+您也可以随时通过设备设置（设置 > 安全与隐私 > 隐私 > Health Connect > 应用权限 > Elan）撤销 Elan 对 Android Health Connect 的访问权限，或在智能手表上撤销传感器权限/卸载 Elan 手表版以删除手表本地数据。
 
 个人数据的披露  
 ~~~~~~~~~~~~~~
